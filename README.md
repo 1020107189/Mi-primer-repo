@@ -7,3 +7,7 @@ Aprender a utilizar GitHub y gestionar cambios en un proyecto.
 
 ## Autora
 Yenifer Alvarez Valencia
+## Herramientas utilizadas
+- GitHub
+- Git
+- Control de versiones
